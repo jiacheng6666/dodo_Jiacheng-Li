@@ -16,7 +16,7 @@ q   = [q1; q2];
 qd  = [q1d; q2d];
 qdd = [q1dd; q2dd];
 
-
+% COM positions in {0}
 xc1 = lc1*cos(q1);                  yc1 = lc1*sin(q1);
 xc2 = l1*cos(q1) + lc2*cos(q1+q2);  yc2 = l1*sin(q1) + lc2*sin(q1+q2);
 
