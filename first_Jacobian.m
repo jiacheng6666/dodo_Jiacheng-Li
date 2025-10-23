@@ -20,6 +20,8 @@ a2 =    l1   ;%TODO%
 alpha2 =  0  ;%TODO%
 
 
+%and also it is cool
+
 L(1) = Revolute('d',d1,'a',a1,'alpha',alpha1,'modified'); 
 L(2) = Revolute('d',d2,'a',a2,'alpha',alpha2,'modified');
 
